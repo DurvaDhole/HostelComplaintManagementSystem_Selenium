@@ -1,0 +1,10 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Hostel Complaint Test Suite">
+    <test name="Hostel Complaint Tests">
+        <classes>
+            <class name="com.hostel.HostelTest"/>
+        </classes>
+    </test>
+</suite>
