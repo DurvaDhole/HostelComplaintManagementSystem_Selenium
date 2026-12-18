@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Complaint Management System</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            width: 450px;
+            margin: 40px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        .options {
+            margin: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 id="heading">Hostel Complaint Form</h1>
+
+    <form id="complaintForm">
+
+        <input type="text"
+               id="name"
+               placeholder="Enter Student Name">
+
+        <input type="text"
+               id="room"
+               placeholder="Enter Room Number">
+
+        <h3>Select Complaint Type</h3>
+
+        <div class="options">
+            <input type="checkbox" id="water">
+            <label for="water">Water Problem</label>
+
+            <input type="checkbox" id="electricity">
+            <label for="electricity">Electricity Problem</label>
+
+            <input type="checkbox" id="cleaning">
+            <label for="cleaning">Cleaning Problem</label>
+        </div>
+
+        <textarea id="complaint"
+                  placeholder="Enter Complaint Details"></textarea>
+
+        <br>
+
+        <button type="button" id="submit"
+                onclick="submitComplaint()">
+            Submit Complaint
+        </button>
+
+    </form>
+
+    <h3 id="msg"></h3>
+
+    <a href="details.html" id="details">
+        View Complaint Details
+    </a>
+
+    <br><br>
+
+    <a href="details.html" id="newWindow"
+       target="_blank">
+        Open Details in New Window
+    </a>
+
+</div>
+
+<script>
+    function submitComplaint() {
+
+        let name = document.getElementById("name").value;
+        let room = document.getElementById("room").value;
+
+        if (name === "" || room === "") {
+            document.getElementById("msg").innerHTML =
+                "Please enter student name and room number";
+        } else {
+            document.getElementById("msg").innerHTML =
+                "Complaint Submitted Successfully!";
+        }
+    }
+</script>
+
+</body>
+</html>
